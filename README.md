@@ -86,6 +86,16 @@ streamlit run app.py
 
 ## Project Goal
 The main goal of this project is to understand customer behaviour and use Machine Learning to help businesses reduce customer churn.
+## 📸 Project Screenshots
+
+### 1. Customer Input Dashboard
+![Dashboard](screenshots/dashboard.webp)
+
+### 2. Prediction Analysis
+![Analysis](screenshots/analysis.webp)
+
+### 3. Customer Prediction History
+![History](screenshots/History%20of%20analysis.webp)
 
 
 
